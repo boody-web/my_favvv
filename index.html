@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For zozeee 💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= صفحة 1: الباسورد ================= -->
+<section class="page active" id="lock">
+  <div class="big">🎁</div>
+  <h1>Hi zozeee</h1>
+  <p>To open your gift,<br>write the name of our favorite person 💗</p>
+  <input id="pass" type="text" placeholder="Write the name here..." autocomplete="off" dir="auto">
+  <button class="btn" id="openBtn">Open 🔓</button>
+  <div id="error"></div>
+</section>
+
+<!-- ================= صفحة 2: الصور والفيديو ================= -->
+<section class="page" id="photos">
+  <h1>zozeee 💗</h1>
+  <div class="flourish">— ❦ —</div>
+
+  <div class="album">
+  <!-- 📸 الصورة الأولى: حط صورتها جنب الملف ده وسميها photo1.jpg -->
+  <div class="card">
+    <img src="e9808852-9155-4626-a742-f9b215d4b8f4.jfif" alt="zozeee 1" data-hint="">
+    <div class="caption">amoooot ana</div>
+  </div>
+
+  <!-- 📸 الصورة التانية: سميها photo2.jpg -->
+  <div class="card">
+    <img src="WhatsApp Image 2026-11-29 at 10.33.23 PM (1).jpeg" alt="zozeee 2" data-hint="Put photo2.jpg here 📸">
+    <div class="caption">mozaaaa</div>
+  </div>
+
+  <!-- 📸 الصورة التالتة: سميها photo3.jpg -->
+  <div class="card">
+    <img src="WhatsApp Image 2026-11-29 at 10.33.23 PM.jpeg" alt="zozeee 3" data-hint="Put photo3.jpg here 📸">
+    <div class="caption">10000000000/10</div>
+  </div>
+
+  <!-- 🎬 الفيديو: سميه video.mp4 -->
+  <div class="card">
+    <video id="video" src="WhatsApp Video 2026-11-29 at 10.33.27 PM.mp4" controls playsinline preload="metadata" data-hint="Put video.mp4 here 🎬"></video>
+
+    <!-- 🎵 الأغنية أو الصوت اللي تحت الفيديو: سميه song.mp3 -->
+    <audio id="song" src="videoplayback (8).mp4" preload="auto"></audio>
+    <button class="btn" id="songBtn">▶ Play the sound 🎵</button>
+  </div>
+
+  </div>
+
+  <button class="btn" data-go="letter">Next ➜</button>
+</section>
+
+<!-- ================= صفحة 3: الرسالة ================= -->
+<section class="page" id="letter">
+  <h1>A letter for you</h1>
+  <div class="flourish">— ❦ —</div>
+
+  <!-- 💌 الظرف: بتدوس عليه تتفتح الرسالة -->
+  <button id="envelope"><span class="env"><span class="seal">♥</span></span>Tap to open your letter</button>
+
+  <div id="sheet">
+    <!-- ✏️ عايز تغير كلام الرسالة؟ عدل الكلام اللي بين <p> و </p> -->
+    <div class="paper-wrap"><div class="paper">
+      <p class="dear">My dear zozeee,</p>
+      <p>I wanted to write you something that you can come back to, whenever you need to remember how special you are.</p>
+      <p>You are just like the moon: beautiful, calm, and you light up everything around you. You are so sweet and so cute, and honestly, there is no one like you.</p>
+      <p>No one is as smart or as talented as you. You put your heart into what you do, and it shows.</p>
+      <p>If you ever feel nervous, take a deep breath and remember that someone believes in you with all his heart.</p>
+      <p>I trust you completely, and I know you will give the most beautiful presentation. Go and shine, the way you always do.</p>
+      <p class="sign">Always cheering for you ♥</p>
+    </div></div>
+    <button class="btn" data-go="choose">Next ➜</button>
+  </div>
+</section>
+
+<!-- ================= صفحة 4: الهدايا ================= -->
+<section class="page" id="choose">
+  <h1>choose your gift</h1>
+  <div class="flourish">— ❦ —</div>
+  <!-- 🎁 اسم الهدية اللي هيظهر في الآخر موجود في data-gift -->
+  <div class="gifts">
+    <button class="gift" data-gift="Chocolate 🍫"><span>🍫</span>Chocolate</button>
+    <button class="gift" data-gift="Bracelet 📿"><span>📿</span>Bracelet</button>
+    <button class="gift" data-gift="Bonbony 🍬"><span>🍬</span>Bonbony</button>
+    <button class="gift" data-gift="ant kefya 🥹💗"><span>🥹</span>ant kefya<small>(yaret n5tar dee)</small></button>
+  </div>
+</section>
+
+<!-- ================= صفحة 5: القلوب ================= -->
+<section class="page" id="final">
+  <div class="big">💖</div>
+  <h1>my fav zozeeee</h1>
+  <div id="chosen"></div>
+</section>
+
+<script src="script.js" > </script>
+</body>
+</html>
